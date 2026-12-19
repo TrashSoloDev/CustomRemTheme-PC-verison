@@ -851,7 +851,7 @@ body,
 }
 
 #app-mount [class*="childWrapper_"] {
-    border-radius: 6px;
+    border-radius: 50%;
     background-color: #61A5D8 !important;
     color: #FFFFFF !important;
 }
@@ -874,6 +874,7 @@ body,
 
 [class*="guildIcon_"],
 [class*="noIcon_"] {
+    border-radius: 50% !important;
     background-color: #61A5D8 !important;
     color: #FFFFFF !important;
 }
@@ -1345,7 +1346,7 @@ body,
    ========================================================================== */
 [class*="wrapper_"][class*="avatar_"],
 [class*="avatar_"] {
-    border-radius: 6px !important;
+    border-radius: 50% !important;
 }
 
 .visual-refresh [class*="avatarWrapper_"]:hover {
@@ -1722,11 +1723,11 @@ body,
 [class*="border_"][class*="speaking_"] {
     box-shadow: inset 0 0 0 3px #61A5D8, 0 0 8px rgba(97, 165, 216, 0.65) !important;
     border-color: #61A5D8 !important;
-    border-radius: 6px;
+    border-radius: 50%;
 }
 
 [class*="voiceAvatar_"] {
-    border-radius: 6px;
+    border-radius: 50%;
 }
 
 [class*="tile_"]:hover [class*="sourceThumbnail_"] {
